@@ -71,7 +71,7 @@ services:
   # Sign-in. The browser reaches it at KEYCLOAK_PUBLIC_URL, by default PUBLIC_HOST:8180, and the
   # gateways at keycloak:8080. Tokens name the browser's address as their issuer.
   keycloak:
-    image: quay.io/keycloak/keycloak:26.8.2
+    image: quay.io/keycloak/keycloak:26.8.3
     command: ["start", "--import-realm"]
     environment:
       KC_DB: postgres
